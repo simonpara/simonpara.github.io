@@ -49,6 +49,30 @@ def author_block(authors, total, me_re):
     return out, max(total - len(shown), 0), me_idx
 
 
+def merge_duplicates(papers):
+    """ADS sometimes keeps a preprint and its proceedings/journal version as
+    separate records. Keep the published one, borrowing the arXiv id and the
+    higher citation count from its twin."""
+    def key(p):
+        return re.sub(r"[^a-z0-9]", "", p["title"].lower())[:50]
+
+    def rank(p):  # higher = better record to keep
+        return (p["refereed"], not p["preprint"], p["citations"])
+
+    merged = {}
+    for p in papers:
+        k = key(p)
+        if k not in merged:
+            merged[k] = p
+            continue
+        keep, other = sorted([merged[k], p], key=rank, reverse=True)
+        keep["arxiv"] = keep["arxiv"] or other["arxiv"]
+        keep["doi"] = keep["doi"] or other["doi"]
+        keep["citations"] = max(keep["citations"], other["citations"])
+        merged[k] = keep
+    return list(merged.values())
+
+
 def h_index(cites):
     cites = sorted(cites, reverse=True)
     return sum(1 for i, c in enumerate(cites, 1) if c >= i)
@@ -103,6 +127,7 @@ def main():
             "doctype": d.get("doctype"),
         })
 
+    papers = merge_duplicates(papers)
     cites = [p["citations"] for p in papers]
     data = {
         "source": "NASA ADS",

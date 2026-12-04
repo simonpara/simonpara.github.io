@@ -1,0 +1,185 @@
+# Single source of truth for the CV page (/cv/).
+# Each section has a title, an icon (Material Symbols name) and a list of entries.
+# Entry keys (all optional): title, org, where, when, text, bullets (list), link.
+
+- title: Research experience
+  icon: science
+  entries:
+    - title: Postdoctoral Fellow
+      org: INAF – OAS
+      where: Bologna, Italy
+      when: Jun 2024 – present
+      bullets:
+        - Investigating cosmic birefringence from CMB polarization data.
+        - Development of novel statistical estimators to extract information on new physics from CMB polarization data.
+    - title: Postdoctoral Fellow
+      org: Waterloo Centre for Astrophysics, University of Waterloo
+      where: Waterloo, ON, Canada
+      when: Jan 2023 – Jun 2024
+      bullets:
+        - Development of novel statistical techniques in cosmology.
+        - Undergraduate students co-tutoring.
+    - title: Postdoctoral Fellow
+      org: University of Milan
+      where: Milan, Italy
+      when: Oct 2021 – Dec 2022
+      bullets:
+        - QUBIC data analysis and forecasting; component separation.
+        - "LSPE: forecasts on cosmological parameter constraints and Bayesian component separation (Commander)."
+        - "LSPE-STRIP: atmospheric contribution characterisation, map-making, cosmological forecasts."
+
+- title: Education
+  icon: school
+  entries:
+    - title: Ph.D. in Physics, Astrophysics and Applied Physics
+      org: University of Milan
+      where: Milan, Italy
+      when: 2021
+      text: "Thesis: <em>CMB Likelihood and Cosmological Parameter estimation in a Bayesian end-to-end framework</em>. Advisor: D. Maino; co-advisor: L. Colombo."
+      bullets:
+        - BeyondPlanck — CMB maps production and quality assessment, mask definition.
+        - Reionisation history modelling from CMB polarisation data.
+        - Angular power spectrum estimation, likelihood implementation, cosmological parameter estimation.
+    - title: M.Sc. in Astronomy and Astrophysics
+      org: Sapienza University of Rome
+      where: Rome, Italy
+      when: 2016
+      text: "Thesis: <em>Constraints on Cosmological Parameters from CMB and Weak Lensing surveys</em>. Advisor: A. Melchiorri. 110 cum laude."
+    - title: B.Sc. in Physics and Astrophysics
+      org: Sapienza University of Rome
+      where: Rome, Italy
+      when: 2014
+      text: "Thesis: <em>Astrophysical evidence of Dark Matter</em>. Advisor: P. de Bernardis."
+
+- title: Collaborations
+  icon: hub
+  entries:
+    - title: LiteBIRD
+      org: CMB polarization from space
+      when: 2025 – present
+      text: Analysis pipeline development, cosmic birefringence forecasts, large-scale CMB anomalies.
+    - title: DESI
+      org: External collaborator
+      when: 2025 – present
+      text: Generalized Additive Models to remove projection effects in the DR2 full-shape cosmological analysis.
+    - title: Cosmoglobe
+      org: End-to-end Bayesian analysis of the microwave sky
+      when: 2021 – present
+      link: https://cosmoglobe.uio.no
+      text: Likelihood methods, CMB maps, cosmological parameter estimation (DR1).
+    - title: QUBIC
+      org: Bolometric interferometry for the CMB
+      when: 2020 – present
+      text: Data analysis, component separation, likelihood and cosmological parameters.
+    - title: LSPE – STRIP
+      org: Large Scale Polarization Explorer
+      when: 2018 – present
+      text: Data analysis, component separation, likelihood and cosmological parameters.
+    - title: BeyondPlanck
+      org: Bayesian end-to-end analysis of Planck LFI
+      when: 2018 – 2022
+      link: https://beyondplanck.science
+      text: Led the cosmological parameter analysis (BeyondPlanck XII); CMB maps and Commander3 component separation.
+
+- title: Teaching & supervision
+  icon: co_present
+  entries:
+    - title: Statistical Tools for Astronomers (PHYS 788)
+      org: University of Waterloo
+      where: Waterloo, ON, Canada
+      when: 2024
+      link: https://github.com/astro-nova/UWAstroStats
+      text: Graduate course — frequentist and Bayesian statistics, ML, applications to cosmology and astrophysics.
+    - title: Co-op and lab co-supervision
+      org: University of Waterloo
+      when: 2023 – 2024
+      bullets:
+        - SNIa likelihoods and the Hubble tension — posterior predictive checks, likelihood coarsening.
+        - Importance-sampling Bayesian model averaging; early dark energy.
+        - "PHYS-437 lab: a reversible-jump MCMC for cosmology."
+    - title: Thesis co-advisor
+      org: University of Milan
+      when: 2021 – 2022
+      bullets:
+        - "M.Sc.: Component separation in CMB B-mode experiments with bolometric interferometry (2022)."
+        - "B.Sc.: Planck-LFI detector behaviour with the final BeyondPlanck release (2022)."
+        - "B.Sc.: Time dependence of Planck-LFI detector properties (2021)."
+    - title: Graduate teaching assistant
+      org: University of Milan
+      when: 2019 – 2022
+      text: Numerical data treatment, astronomy and data modelling laboratories.
+
+- title: Invited talks
+  icon: campaign
+  entries:
+    - title: Hints of new physics from CMB polarization measurements
+      org: Hot topics in Modern Cosmology – Spontaneous Workshop XVII, IESC
+      where: Cargèse, France
+      when: Mar 2025
+    - title: "Advancing cosmological data analysis: reducing biases and including model choice as a source of uncertainty"
+      org: Astro seminar, University of Milan
+      where: Milan, Italy
+      when: Jan 2025
+    - title: CMB analysis within a Bayesian end-to-end framework
+      org: Waterloo Centre for Astrophysics seminar
+      where: Waterloo, Canada
+      when: Feb 2023
+    - title: CMB constraints with end-to-end error propagation
+      org: Cosmoglobe kick-off meeting
+      where: Online
+      when: Jun 2021
+    - title: "CMB analysis with end-to-end error propagation: likelihood and cosmological parameters"
+      org: BeyondPlanck release conference
+      where: Online
+      when: Nov 2020
+
+- title: Conference talks
+  icon: record_voice_over
+  entries:
+    - title: The cosmological analysis of Planck LFI raw data from BeyondPlanck and beyond
+      org: 17th Marcel Grossmann Meeting
+      where: Pescara, Italy
+      when: Jul 2024
+    - title: Introducing Bayesian Model Averaging to include model uncertainty in cosmological parameter estimates
+      org: 17th Marcel Grossmann Meeting
+      where: Pescara, Italy
+      when: Jul 2024
+    - title: "Poster: Models for studying the reionisation history of the Universe with CMB polarisation data"
+      org: 10th Young Researcher Meeting
+      where: Rome, Italy
+      when: Jun 2019
+
+- title: Outreach & community
+  icon: diversity_3
+  entries:
+    - title: Public lecturer
+      org: Planetario di Milano “Ulrico Hoepli”
+      when: 2019 – 2023
+      text: Public lectures and podcasts on cosmology and astrophysics.
+    - title: EDI Journal Club & grad/undergrad mentoring program
+      org: University of Waterloo
+      when: 2023 – 2024
+
+- title: Industry
+  icon: work
+  entries:
+    - title: Data Scientist
+      org: Freeda Media
+      where: Milan, Italy
+      when: 2017 – 2018
+      text: Neural networks and ML for digital content impact forecasting.
+    - title: Data Scientist
+      org: Edison S.p.A.
+      where: Milan, Italy
+      when: 2016 – 2017
+      text: ML for meteorological, renewable energy and gas demand forecasting.
+
+- title: Skills
+  icon: code
+  skills:
+    - name: Languages
+      value: Python, Fortran, IDL, SQL
+    - name: Cosmology
+      value: CAMB, CosmoMC, Cobaya, Commander1/3, HEALPix, PySM
+    - name: Python
+      value: numpy, scipy, pandas, matplotlib, MCMC and ML tools

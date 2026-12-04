@@ -1,0 +1,6 @@
+{
+  "query": "orcid:0000-0002-2753-5211 OR author:\"Paradiso, Simone\" OR (author:\"Paradiso, S\" year:2016-)",
+  "me": "^Paradiso, S",
+  "exclude_bibcodes": [],
+  "exclude_doctypes": ["abstract", "software", "catalog", "erratum", "proposal", "talk", "circular", "newsletter", "obituary", "bookreview", "pressrelease"]
+}

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% set title = "CV" %}
+{% set description = "Curriculum vitae of Simone Paradiso." %}
+{% block content %}
+<header class="page-head page-head--row">
+  <div>
+    <h1 class="headline">Curriculum Vitae</h1>
+    <p class="muted">{{ site.author.role }} · {{ site.author.affiliation }}</p>
+  </div>
+  <div class="page-head__actions no-print">
+    <a class="btn btn--filled" href="{{ site.author.cv_pdf }}"><span class="material-symbols-outlined" aria-hidden="true">download</span>Full CV (PDF)</a>
+    <button class="btn btn--outlined" type="button" onclick="window.print()"><span class="material-symbols-outlined" aria-hidden="true">print</span>Print</button>
+  </div>
+</header>
+
+<nav class="toc no-print" aria-label="CV sections">
+  {% for s in cv %}<a class="chip" href="#{{ s.title|slugify }}">{{ s.title }}</a>{% endfor %}
+  <a class="chip" href="#publications">Publications</a>
+</nav>
+
+{% for s in cv %}
+<section class="cv-section card card--outlined" id="{{ s.title|slugify }}">
+  <h2 class="cv-section__title"><span class="material-symbols-outlined" aria-hidden="true">{{ s.icon }}</span>{{ s.title }}</h2>
+  {% if s.skills %}
+  <dl class="skills">
+    {% for k in s.skills %}<dt>{{ k.name }}</dt><dd>{{ k.value }}</dd>{% endfor %}
+  </dl>
+  {% endif %}
+  {% for e in s.entries or [] %}
+  <div class="cv-entry">
+    <div class="cv-entry__when">{{ e.when }}</div>
+    <div class="cv-entry__body">
+      <h3 class="cv-entry__title">{% if e.link %}<a href="{{ e.link }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</h3>
+      {% if e.org or e.where %}<p class="cv-entry__org">{{ [e.org, e.where]|select|join(" · ") }}</p>{% endif %}
+      {% if e.text %}<p>{{ e.text|safe }}</p>{% endif %}
+      {% if e.bullets %}<ul>{% for i in e.bullets %}<li>{{ i|safe }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+{% endfor %}
+
+{% set m = pubs.metrics %}
+<section class="cv-section card card--outlined" id="publications">
+  <h2 class="cv-section__title"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span>Publications</h2>
+  <p>
+    {{ m.papers }} publications ({{ m.refereed }} refereed, {{ m.first_author }} as first author){% if m.citations %},
+    {{ m.citations }} citations, h-index {{ m.h_index }}{% endif %} — source: NASA ADS, {{ pubs.updated|date("%B %Y") }}.
+    <a href="/publications/" class="no-print">See the full list →</a>
+  </p>
+</section>
+{% endblock %}

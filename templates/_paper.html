@@ -1,0 +1,28 @@
+{# One publication. Expects variable `p`. #}
+<article class="paper" data-refereed="{{ p.refereed|lower }}" data-first="{{ p.first_author|lower }}" data-text="{{ (p.title ~ ' ' ~ p.pub)|lower|striptags }}">
+  <h3 class="paper__title">
+    {% if p.bibcode %}<a href="https://ui.adsabs.harvard.edu/abs/{{ p.bibcode }}/abstract">{{ p.title|safe }}</a>
+    {% elif p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">{{ p.title|safe }}</a>
+    {% else %}{{ p.title|safe }}{% endif %}
+  </h3>
+  <p class="paper__authors">
+    {%- for a in p.authors -%}
+    {%- if a.gap %}… {% endif -%}
+    {%- if a.me %}<strong>{{ a.name }}</strong>{% else %}{{ a.name }}{% endif -%}
+    {%- if not loop.last %}, {% endif -%}
+    {%- endfor -%}
+    {%- if p.others > 0 %} <span class="muted">+{{ p.others }} other{{ 's' if p.others != 1 }}</span>{% endif -%}
+  </p>
+  <p class="paper__venue">
+    {{ p.pub }}{% if not p.preprint %}{% if p.volume %} {{ p.volume }}{% endif %}{% if p.page %}, {{ p.page }}{% endif %}{% endif %} ({{ p.year }})
+  </p>
+  <div class="paper__actions">
+    {% if p.first_author %}<span class="badge badge--primary">First author</span>{% endif %}
+    {% if p.refereed %}<span class="badge">Refereed</span>{% elif p.preprint %}<span class="badge badge--muted">Preprint</span>{% endif %}
+    {% if p.citations %}<span class="badge badge--muted" title="Citations (NASA ADS)"><span class="material-symbols-outlined" aria-hidden="true">format_quote</span>{{ p.citations }}</span>{% endif %}
+    <span class="spacer"></span>
+    {% if p.bibcode %}<a class="link-chip" href="https://ui.adsabs.harvard.edu/abs/{{ p.bibcode }}/abstract">ADS</a>{% endif %}
+    {% if p.arxiv %}<a class="link-chip" href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a><a class="link-chip" href="https://arxiv.org/pdf/{{ p.arxiv }}">PDF</a>{% endif %}
+    {% if p.doi %}<a class="link-chip" href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
+  </div>
+</article>

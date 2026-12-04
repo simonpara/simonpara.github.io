@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% set title = "Publications" %}
+{% set description = "Publications of Simone Paradiso, automatically synced from NASA ADS." %}
+{% block content %}
+{% set m = pubs.metrics %}
+<header class="page-head">
+  <h1 class="headline">Publications</h1>
+  <p class="muted">Updated {{ pubs.updated|date("%d %b %Y") }} · <a href="{{ ads_url }}">Full list on NASA ADS</a></p>
+</header>
+
+<section class="stats">
+  <div class="stat"><span class="stat__value">{{ m.papers }}</span><span class="stat__label">Papers</span></div>
+  <div class="stat"><span class="stat__value">{{ m.refereed }}</span><span class="stat__label">Refereed</span></div>
+  <div class="stat"><span class="stat__value">{{ m.first_author }}</span><span class="stat__label">First author</span></div>
+  {% if m.citations %}
+  <div class="stat"><span class="stat__value">{{ m.citations }}</span><span class="stat__label">Citations</span></div>
+  <div class="stat"><span class="stat__value">{{ m.h_index }}</span><span class="stat__label">h-index</span></div>
+  {% endif %}
+</section>
+
+<div class="toolbar" role="search">
+  <div class="chips chips--filter" role="group" aria-label="Filter publications">
+    <button class="chip chip--filter is-selected" data-filter="all" aria-pressed="true">All</button>
+    <button class="chip chip--filter" data-filter="first" aria-pressed="false">First author</button>
+    <button class="chip chip--filter" data-filter="refereed" aria-pressed="false">Refereed</button>
+  </div>
+  <label class="search">
+    <span class="material-symbols-outlined" aria-hidden="true">search</span>
+    <input type="search" id="paper-search" placeholder="Search titles" aria-label="Search titles">
+  </label>
+</div>
+
+<div id="paper-list">
+{% for year, papers in papers_by_year %}
+  <section class="year-group">
+    <h2 class="year-group__title">{{ year }}</h2>
+    <div class="papers">
+      {% for p in papers %}{% include "_paper.html" %}{% endfor %}
+    </div>
+  </section>
+{% endfor %}
+</div>
+<p class="empty muted" id="paper-empty" hidden>No publications match.</p>
+{% endblock %}

@@ -1,0 +1,19 @@
+title: Simone Paradiso
+description: Cosmologist working on the Cosmic Microwave Background — data analysis, cosmic birefringence and statistical methods.
+url: https://simonpara.github.io
+
+author:
+  name: Simone Paradiso
+  role: Postdoctoral Fellow
+  affiliation: INAF – OAS Bologna
+  affiliation_url: https://www.oas.inaf.it
+  email: simone.paradiso@outlook.it
+  photo: /assets/img/profile.jpg
+  cv_pdf: /assets/pdf/Simone_Paradiso_fullCV.pdf
+  orcid: 0000-0002-2753-5211
+  github: simonpara
+
+nav:
+  - { title: About, url: / }
+  - { title: Publications, url: /publications/ }
+  - { title: CV, url: /cv/ }

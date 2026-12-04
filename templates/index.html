@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero card card--filled">
+  <img class="hero__photo" src="{{ site.author.photo }}" alt="Portrait of {{ site.author.name }}" width="180" height="240">
+  <div class="hero__body">
+    <h1 class="display">{{ site.author.name }}</h1>
+    <p class="hero__role">{{ site.author.role }} · <a href="{{ site.author.affiliation_url }}">{{ site.author.affiliation }}</a></p>
+    <p>
+      I am a cosmologist working on the <strong>Cosmic Microwave Background</strong>. On the observational side I work on
+      data analysis — component separation, likelihoods and cosmological parameter estimation. On the theory side I am
+      interested in probing physics beyond the standard model through <strong>cosmic birefringence</strong> and in the
+      reionization history of the Universe. I am also a statistical-cosmology enthusiast: model uncertainty, Bayesian model
+      averaging and robust inference for large-scale structure.
+    </p>
+    <div class="chips">
+      <a class="chip chip--tonal" href="{{ site.author.cv_pdf }}"><span class="material-symbols-outlined" aria-hidden="true">description</span>CV (PDF)</a>
+      <a class="chip" href="{{ ads_url }}"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span>NASA ADS</a>
+      <a class="chip" href="https://arxiv.org/search/?searchtype=author&amp;query=Paradiso%2C+Simone"><span class="material-symbols-outlined" aria-hidden="true">article</span>arXiv</a>
+      <a class="chip" href="https://orcid.org/{{ site.author.orcid }}"><span class="material-symbols-outlined" aria-hidden="true">badge</span>ORCID</a>
+      <a class="chip" href="https://github.com/{{ site.author.github }}"><span class="material-symbols-outlined" aria-hidden="true">code</span>GitHub</a>
+      <a class="chip" href="mailto:{{ site.author.email }}"><span class="material-symbols-outlined" aria-hidden="true">mail</span>Email</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section__title">Research interests</h2>
+  <div class="chips chips--static">
+    {% for t in ["CMB data analysis", "Component separation", "Cosmic birefringence", "Reionization", "Likelihoods & parameter estimation", "Bayesian model averaging", "Large-scale structure (EFT)"] %}
+    <span class="chip chip--outline">{{ t }}</span>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section__title">Currently involved in</h2>
+  <div class="grid">
+    <div class="card card--outlined mini"><h3>LiteBIRD</h3><p>Birefringence forecasts, analysis pipeline, large-scale anomalies.</p></div>
+    <div class="card card--outlined mini"><h3><a href="https://cosmoglobe.uio.no">Cosmoglobe</a></h3><p>End-to-end Bayesian analysis of the microwave sky.</p></div>
+    <div class="card card--outlined mini"><h3>DESI</h3><p>External collaborator — projection effects in DR2 full-shape analyses.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Selected publications</h2>
+    <a class="text-btn" href="/publications/">All publications<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+  </div>
+  <div class="papers">
+    {% for p in selected %}{% include "_paper.html" %}{% endfor %}
+  </div>
+</section>
+{% endblock %}

@@ -54,7 +54,7 @@ def load():
         "cv": cv,
         "pubs": pubs,
         "papers_by_year": [(y, list(g)) for y, g in groupby(papers, key=lambda p: p["year"])],
-        "selected": [by_arxiv[a] for a in selected if a in by_arxiv][:6],
+        "selected": [by_arxiv[a] for a in selected if a in by_arxiv],
         "ads_url": f"https://ui.adsabs.harvard.edu/search/q={query}&sort=date%20desc",
         "build_id": dt.datetime.now().strftime("%Y%m%d%H%M%S"),
         "year": dt.date.today().year,

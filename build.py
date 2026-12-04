@@ -92,7 +92,8 @@ def build_pdf(env, ctx):
             sys.exit("Chrome/Chromium not found: cannot build the CV PDF")
         print("! Chrome not found: skipping the CV PDF (set CHROME=/path/to/chrome)")
         return
-    html = env.get_template("cv_pdf.html").render(**ctx)
+    photo = ROOT / ctx["site"]["author"]["photo"].lstrip("/")
+    html = env.get_template("cv_pdf.html").render(photo_uri=photo.as_uri(), **ctx)
     dest.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         src = Path(tmp) / "cv.html"

@@ -4,115 +4,226 @@
 <meta charset="utf-8">
 <title>{{ site.author.name }} — Curriculum Vitae</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,300..700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..500,0..1,0&display=block">
 <style>
+  /* Material 3 tokens — same palette as the website (light scheme) */
+  :root {
+    --primary: #2f5ca8;
+    --on-primary: #ffffff;
+    --primary-container: #d8e2ff;
+    --on-primary-container: #001a43;
+    --secondary-container: #dbe2f9;
+    --on-secondary-container: #141b2c;
+    --surface: #ffffff;
+    --surface-container-low: #f4f3f9;
+    --surface-container: #eeedf4;
+    --on-surface: #1a1b20;
+    --on-surface-variant: #44474f;
+    --outline: #74777f;
+    --outline-variant: #c4c6d0;
+  }
   @page {
     size: A4;
-    margin: 16mm 17mm 18mm;
-    @bottom-center { content: counter(page) " / " counter(pages); font: 8pt "Roboto Flex", sans-serif; color: #74777f; }
+    margin: 13mm 14mm 15mm;
+    @bottom-right { content: counter(page) " / " counter(pages); font: 500 7.5pt "Roboto Flex", sans-serif; color: #74777f; }
+    @bottom-left { content: "Simone Paradiso — Curriculum Vitae"; font: 7.5pt "Roboto Flex", sans-serif; color: #74777f; }
   }
+  @page :first { @bottom-left { content: none; } }
+
   * { box-sizing: border-box; }
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { margin: 0; font: 9.6pt/1.45 "Roboto Flex", Roboto, Helvetica, Arial, sans-serif; color: #1a1b20; }
+  body { margin: 0; font: 9.4pt/1.45 "Roboto Flex", Roboto, Helvetica, Arial, sans-serif; color: var(--on-surface); }
   a { color: inherit; text-decoration: none; }
-  em { font-style: italic; }
+  p { margin: 0; }
   strong { font-weight: 600; }
-  p { margin: 0 0 4pt; }
+  .ms {
+    font-family: "Material Symbols Outlined"; font-weight: normal; font-style: normal; line-height: 1;
+    letter-spacing: normal; text-transform: none; white-space: nowrap; direction: ltr;
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 20; -webkit-font-feature-settings: "liga";
+  }
 
-  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 12pt;
-           padding-bottom: 8pt; border-bottom: 2pt solid #2f5ca8; margin-bottom: 4pt; }
-  h1 { font-size: 24pt; font-weight: 400; letter-spacing: -.01em; margin: 0; line-height: 1.1; }
-  .role { color: #44474f; font-size: 10.5pt; margin-top: 3pt; }
-  .contacts { text-align: right; font-size: 8.6pt; color: #44474f; line-height: 1.55; }
-  .contacts a { color: #2f5ca8; }
-  .updated { font-size: 7.8pt; color: #74777f; text-align: right; margin-bottom: 6pt; }
+  /* ---------- Header card ---------- */
+  .hero {
+    display: flex; align-items: center; gap: 7mm;
+    background: var(--primary-container); color: var(--on-primary-container);
+    border-radius: 7mm; padding: 6mm 7mm;
+  }
+  .avatar { width: 30mm; height: 30mm; border-radius: 50%; object-fit: cover; object-position: 50% 30%;
+            border: 1mm solid var(--surface); flex-shrink: 0; }
+  .hero h1 { font-size: 27pt; font-weight: 400; letter-spacing: -.02em; line-height: 1.05; margin: 0; }
+  .hero .role { font-size: 11pt; margin: 1.5mm 0 3.5mm; opacity: .85; }
+  .chips { display: flex; flex-wrap: wrap; gap: 1.6mm; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 1.3mm; height: 6.6mm; padding: 0 3mm;
+    border-radius: 2mm; font-size: 8.4pt; font-weight: 500; white-space: nowrap;
+  }
+  .hero .chip { background: rgba(255,255,255,.72); color: var(--on-primary-container); }
+  .chip .ms { font-size: 11pt; color: var(--primary); }
 
-  section { margin-top: 12pt; }
-  h2 { font-size: 9.2pt; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: #2f5ca8;
-       border-bottom: .6pt solid #c4c6d0; padding-bottom: 2.5pt; margin: 0 0 5pt; break-after: avoid; }
-  .intro { color: #2c2e35; margin-bottom: 5pt; text-align: justify; }
+  /* ---------- Stats ---------- */
+  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5mm; margin-top: 3.5mm; }
+  .stat { background: var(--surface-container-low); border-radius: 4mm; padding: 2.6mm 3.5mm; }
+  .stat b { display: block; font-size: 16pt; font-weight: 400; color: var(--primary); line-height: 1.15; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 6.8pt; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--on-surface-variant); }
+  .updated { text-align: right; font-size: 7.4pt; color: var(--outline); margin-top: 1.6mm; }
 
-  .entry { display: grid; grid-template-columns: 31mm 1fr; column-gap: 4mm; padding: 3pt 0; break-inside: avoid; }
-  .when { color: #2f5ca8; font-weight: 500; font-size: 8.6pt; padding-top: 1pt; font-variant-numeric: tabular-nums; }
-  .title { font-weight: 600; }
-  .org { color: #44474f; }
-  .entry p { margin: 1pt 0 0; }
-  ul { margin: 2pt 0 0; padding-left: 11pt; }
-  li { margin: .5pt 0; }
-  li::marker { color: #74777f; }
+  /* ---------- Sections ---------- */
+  section { margin-top: 6mm; }
+  h2 {
+    display: flex; align-items: center; gap: 2.6mm; margin: 0 0 2.6mm;
+    font-size: 13pt; font-weight: 500; letter-spacing: -.005em; break-after: avoid;
+  }
+  h2 .ms {
+    width: 8mm; height: 8mm; border-radius: 2.6mm; display: grid; place-items: center; font-size: 12.5pt;
+    background: var(--primary-container); color: var(--on-primary-container);
+  }
+  .intro {
+    background: var(--surface-container-low); border-radius: 4mm; padding: 3mm 4mm; margin-bottom: 2.5mm;
+    color: var(--on-surface-variant); text-align: justify; break-inside: avoid;
+  }
+  .sec-bullets { margin: 0; padding-left: 4.5mm; }
+  .sec-bullets li { margin: .8mm 0; }
 
-  dl { display: grid; grid-template-columns: 31mm 1fr; column-gap: 4mm; row-gap: 2pt; margin: 0; }
-  dt { color: #2f5ca8; font-weight: 500; font-size: 8.6pt; }
-  dd { margin: 0; }
+  .entry { display: grid; grid-template-columns: 31mm 1fr; column-gap: 3.5mm; padding: 1.8mm 0; break-inside: avoid; }
+  .entry + .entry { border-top: .25mm solid #e4e4ec; }
+  .when {
+    justify-self: start; align-self: start; margin-top: .2mm;
+    background: var(--secondary-container); color: var(--on-secondary-container);
+    border-radius: 99px; padding: .7mm 2.6mm; font-size: 7.7pt; font-weight: 600; white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .when:empty { display: none; }
+  .title { font-weight: 600; font-size: 9.8pt; }
+  .title a { color: var(--primary); }
+  .org { color: var(--on-surface-variant); font-size: 8.9pt; }
+  .entry p { margin-top: .8mm; }
+  ul { margin: 1mm 0 0; padding-left: 4.2mm; }
+  li { margin: .4mm 0; }
+  li::marker { color: var(--primary); }
 
-  ol.pubs { margin: 4pt 0 0; padding-left: 0; list-style: none; }
-  ol.pubs li { display: grid; grid-template-columns: 7mm 1fr; padding: 2.5pt 0; break-inside: avoid; }
-  .num { color: #74777f; font-size: 8.4pt; font-variant-numeric: tabular-nums; }
-  .ptitle { font-style: italic; }
-  .pmeta { color: #44474f; font-size: 8.8pt; }
-  .cites { color: #2f5ca8; font-weight: 500; white-space: nowrap; }
+  /* Skills as chips */
+  .skills { break-inside: avoid; display: grid; grid-template-columns: 31mm 1fr; column-gap: 3.5mm; row-gap: 2mm; align-items: center; }
+  .skills dt { font-weight: 600; color: var(--on-surface-variant); font-size: 8.8pt; }
+  .skills dd { margin: 0; display: flex; flex-wrap: wrap; gap: 1.4mm; }
+  .skills .chip { height: 5.8mm; padding: 0 2.6mm; border: .3mm solid var(--outline-variant); color: var(--on-surface-variant); font-size: 8pt; }
+
+  /* ---------- Publications ---------- */
+  .pubs { list-style: none; margin: 0; padding: 0; }
+  .pub { display: grid; grid-template-columns: 8mm 1fr; padding: 1.6mm 0; break-inside: avoid; }
+  .pub + .pub { border-top: .25mm solid #e4e4ec; }
+  .num { color: var(--outline); font-size: 8pt; font-weight: 500; padding-top: .4mm; font-variant-numeric: tabular-nums; }
+  .ptitle { font-weight: 500; font-size: 9.4pt; }
+  .authors, .venue { color: var(--on-surface-variant); font-size: 8.5pt; }
+  .authors strong { color: var(--on-surface); }
+  .venue { font-style: italic; }
+  .venue-row { display: flex; flex-wrap: wrap; align-items: center; gap: .6mm 1.4mm; }
+  .badge { display: inline-flex; align-items: center; gap: .6mm; height: 4.2mm; padding: 0 1.8mm; border-radius: 1.4mm;
+           font-size: 7pt; font-weight: 600; letter-spacing: .02em; background: var(--surface-container); color: var(--on-surface-variant); }
+  .badge .ms { font-size: 9pt; }
+  .badge--primary { background: var(--primary-container); color: var(--on-primary-container); }
+  .badge--cite { background: var(--secondary-container); color: var(--on-secondary-container); }
+
+  /* ---------- References as outlined cards ---------- */
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm; }
+  .card { border: .3mm solid var(--outline-variant); border-radius: 4mm; padding: 3mm 3.5mm; break-inside: avoid; }
+  .card .title { display: block; }
+  .card .org { display: block; margin-top: .5mm; }
+  .card .mail { display: flex; align-items: center; gap: 1.2mm; margin-top: 1.5mm; color: var(--primary); font-size: 8.5pt; }
+  .card .mail .ms { font-size: 10.5pt; }
 </style>
 </head>
 <body>
+{% macro entry(e) %}
+<div class="entry">
+  <div class="when">{{ e.when or "" }}</div>
+  <div>
+    <div><span class="title">{% if e.link %}<a href="{{ e.link }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</span></div>
+    {% if e.org or e.where %}<div class="org">{{ [e.org, e.where]|select|join(" · ") }}</div>{% endif %}
+    {% if e.text %}<p>{{ e.text|safe }}</p>{% endif %}
+    {% if e.bullets %}<ul>{% for b in e.bullets %}<li>{{ b|safe }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+</div>
+{% endmacro %}
+
 {% macro render_section(s) %}
 <section>
-  <h2>{{ s.title }}</h2>
+  <h2><span class="ms">{{ s.icon }}</span>{{ s.title }}</h2>
   {% if s.intro %}<p class="intro">{{ s.intro|safe }}</p>{% endif %}
-  {% if s.bullets %}<ul>{% for b in s.bullets %}<li>{{ b|safe }}</li>{% endfor %}</ul>{% endif %}
+  {% if s.bullets %}<ul class="sec-bullets">{% for b in s.bullets %}<li>{{ b|safe }}</li>{% endfor %}</ul>{% endif %}
   {% if s.skills %}
-  <dl>{% for k in s.skills %}<dt>{{ k.name }}</dt><dd>{{ k.value }}</dd>{% endfor %}</dl>
+  <dl class="skills">
+    {% for k in s.skills %}<dt>{{ k.name }}</dt><dd>{% for v in k.value.split(", ") %}<span class="chip">{{ v }}</span>{% endfor %}</dd>{% endfor %}
+  </dl>
   {% endif %}
-  {% for e in s.entries or [] %}
-  <div class="entry">
-    <div class="when">{{ e.when or "" }}</div>
-    <div>
-      <div><span class="title">{% if e.link %}<a href="{{ e.link }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</span>{% if e.org or e.where %} — <span class="org">{{ [e.org, e.where]|select|join(", ") }}</span>{% endif %}</div>
-      {% if e.text %}<p>{{ e.text|safe }}</p>{% endif %}
-      {% if e.bullets %}<ul>{% for b in e.bullets %}<li>{{ b|safe }}</li>{% endfor %}</ul>{% endif %}
+  {% if s.pdf_only and s.entries %}
+  <div class="cards">
+    {% for e in s.entries %}
+    <div class="card">
+      <span class="title">{{ e.title }}</span>
+      <span class="org">{{ e.org }}</span>
+      {% if e.text %}<span class="mail"><span class="ms">mail</span>{{ e.text }}</span>{% endif %}
     </div>
+    {% endfor %}
   </div>
-  {% endfor %}
+  {% else %}
+  {% for e in s.entries or [] %}{{ entry(e) }}{% endfor %}
+  {% endif %}
 </section>
 {% endmacro %}
 
-<header>
+{% set m = pubs.metrics %}
+<header class="hero">
+  <img class="avatar" src="{{ photo_uri }}" alt="">
   <div>
     <h1>{{ site.author.name }}</h1>
     <div class="role">{{ site.author.role }} · {{ site.author.affiliation }}</div>
-  </div>
-  <div class="contacts">
-    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><br>
-    <a href="{{ site.url }}">{{ site.url|replace("https://", "") }}</a><br>
-    ORCID <a href="https://orcid.org/{{ site.author.orcid }}">{{ site.author.orcid }}</a>
+    <div class="chips">
+      <a class="chip" href="mailto:{{ site.author.email }}"><span class="ms">mail</span>{{ site.author.email }}</a>
+      <a class="chip" href="{{ site.url }}"><span class="ms">language</span>{{ site.url|replace("https://", "") }}</a>
+      <a class="chip" href="https://orcid.org/{{ site.author.orcid }}"><span class="ms">badge</span>ORCID {{ site.author.orcid }}</a>
+      <a class="chip" href="https://github.com/{{ site.author.github }}"><span class="ms">code</span>github.com/{{ site.author.github }}</a>
+    </div>
   </div>
 </header>
-<div class="updated">Updated {{ today|date("%B %Y") }}</div>
+
+<div class="stats">
+  <div class="stat"><b>{{ m.papers }}</b><span>Papers</span></div>
+  <div class="stat"><b>{{ m.refereed }}</b><span>Refereed</span></div>
+  <div class="stat"><b>{{ m.first_author }}</b><span>First author</span></div>
+  <div class="stat"><b>{{ m.citations or "—" }}</b><span>Citations</span></div>
+  <div class="stat"><b>{{ m.h_index or "—" }}</b><span>h-index</span></div>
+</div>
+<div class="updated">Updated {{ today|date("%d %B %Y") }} · metrics from NASA ADS</div>
 
 {% for s in cv if not s.pdf_only %}{{ render_section(s) }}{% endfor %}
 
-{% set m = pubs.metrics %}
 <section>
-  <h2>Publications</h2>
+  <h2><span class="ms">menu_book</span>Publications</h2>
   <p class="intro">
     {{ m.papers }} publications ({{ m.refereed }} refereed, {{ m.first_author }} as first author){% if m.citations %},
     {{ m.citations }} citations, h-index {{ m.h_index }}{% endif %} — source: NASA ADS, {{ pubs.updated|date("%B %Y") }}.
-    Full, always up-to-date list at <a href="{{ site.url }}/publications/" style="color:#2f5ca8">{{ site.url|replace("https://", "") }}/publications</a>.
+    Always up to date at <a href="{{ site.url }}/publications/" style="color:var(--primary);font-weight:500">{{ site.url|replace("https://", "") }}/publications</a>.
   </p>
   <ol class="pubs">
     {% for p in papers %}
-    <li>
-      <span class="num">{{ loop.revindex }}.</span>
+    <li class="pub">
+      <span class="num">{{ loop.revindex }}</span>
       <div>
-        <span class="ptitle">{% if p.bibcode %}<a href="https://ui.adsabs.harvard.edu/abs/{{ p.bibcode }}/abstract">{{ p.title|safe }}</a>{% else %}{{ p.title|safe }}{% endif %}</span><br>
-        <span class="pmeta">
+        <div class="ptitle">{% if p.bibcode %}<a href="https://ui.adsabs.harvard.edu/abs/{{ p.bibcode }}/abstract">{{ p.title|safe }}</a>{% else %}{{ p.title|safe }}{% endif %}</div>
+        <div class="authors">
           {%- for a in p.authors -%}
           {%- if a.gap %}… {% endif -%}
           {%- if a.me %}<strong>{{ a.name }}</strong>{% else %}{{ a.name }}{% endif -%}
           {%- if not loop.last %}, {% endif -%}
           {%- endfor -%}
-          {%- if p.others > 0 %} +{{ p.others }} co-author{{ "s" if p.others != 1 }}{% endif %}<br>
-          {{ p.pub }}{% if not p.preprint %}{% if p.volume %}, {{ p.volume }}{% endif %}{% if p.page %}, {{ p.page }}{% endif %}{% endif %} ({{ p.year }}){% if p.arxiv and p.preprint %}, arXiv:{{ p.arxiv }}{% endif %}
-          {%- if p.citations %} · <span class="cites">{{ p.citations }} citation{{ 's' if p.citations != 1 }}</span>{% endif %}
-        </span>
+          {%- if p.others > 0 %} +{{ p.others }} co-author{{ "s" if p.others != 1 }}{% endif %}
+        </div>
+        <div class="venue-row">
+          <span class="venue">{{ p.pub }}{% if not p.preprint %}{% if p.volume %}, {{ p.volume }}{% endif %}{% if p.page %}, {{ p.page }}{% endif %}{% endif %} ({{ p.year }}){% if p.arxiv and p.preprint %}, arXiv:{{ p.arxiv }}{% endif %}</span>
+          {% if p.first_author %}<span class="badge badge--primary">First author</span>{% endif %}
+          {% if p.preprint %}<span class="badge">Preprint</span>{% endif %}
+          {% if p.citations %}<span class="badge badge--cite"><span class="ms">format_quote</span>{{ p.citations }}</span>{% endif %}
+        </div>
       </div>
     </li>
     {% endfor %}

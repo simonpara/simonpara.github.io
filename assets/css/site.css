@@ -176,7 +176,7 @@ a.chip--tonal:hover { background: color-mix(in srgb, var(--primary-container) 85
 .section__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .section__title { font-size: 1.35rem; font-weight: 500; margin-bottom: 16px; }
 .section .chips { margin-top: 0; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
 .mini { padding: 18px 20px; }
 .mini h3 { font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
 .mini p { margin: 0; color: var(--on-surface-variant); font-size: .92rem; line-height: 1.5; }

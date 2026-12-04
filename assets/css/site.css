@@ -245,6 +245,10 @@ a.chip--tonal:hover { background: color-mix(in srgb, var(--primary-container) 85
   font-size: 20px; width: 36px; height: 36px; display: grid; place-items: center;
   border-radius: 10px; background: var(--primary-container); color: var(--on-primary-container);
 }
+.cv-section__intro { color: var(--on-surface-variant); margin: 4px 0 8px; }
+.cv-section__bullets { margin: 4px 0 0; padding-left: 18px; }
+.cv-section__bullets li { margin: 4px 0; }
+.cv-section__bullets li::marker { color: var(--outline); }
 .cv-entry { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 14px 0; }
 .cv-entry + .cv-entry { border-top: 1px solid color-mix(in srgb, var(--outline-variant) 60%, transparent); }
 .cv-entry__when { font-size: .85rem; font-weight: 500; color: var(--primary); padding-top: 2px; font-variant-numeric: tabular-nums; }

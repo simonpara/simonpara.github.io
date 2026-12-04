@@ -10,7 +10,7 @@ hand-written Material 3 stylesheet. No frameworks, no Ruby.
 | Page templates | `templates/` (`base.html` is the shared layout) |
 | Site info (name, links, nav) | `data/site.yml` |
 | CV (single source of truth) | `data/cv.yml` → `/cv/` |
-| CV PDF | `assets/pdf/Simone_Paradiso_fullCV.pdf` |
+| CV PDF | generated from `data/cv.yml` + ADS on every build (`templates/cv_pdf.html`) |
 | Publications (auto-generated) | `data/publications.json` → `/publications/` |
 | Papers highlighted on the home page | `data/selected.yml` (arXiv ids) |
 | ADS query / exclusions | `data/ads.json` |

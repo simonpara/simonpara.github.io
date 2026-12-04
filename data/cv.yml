@@ -1,6 +1,10 @@
-# Single source of truth for the CV page (/cv/).
-# Each section has a title, an icon (Material Symbols name) and a list of entries.
+# Single source of truth for the CV: the web page (/cv/) AND the PDF
+# (assets/pdf/Simone_Paradiso_fullCV.pdf, regenerated on every build).
+#
+# Section keys: title, icon (Material Symbols name), intro (paragraph),
+#   bullets (list), entries (list), skills (list), pdf_only (true = PDF only).
 # Entry keys (all optional): title, org, where, when, text, bullets (list), link.
+# Text may contain simple HTML such as <em>…</em>.
 
 - title: Research experience
   icon: science
@@ -53,6 +57,16 @@
 
 - title: Collaborations
   icon: hub
+  intro: >-
+    During my Master's thesis I contributed to the science forecasts for the proposed CMB satellite <em>CORE</em>.
+    As a graduate student I joined <em>BeyondPlanck</em>, which set a new standard for CMB data analysis through a
+    fully Bayesian end-to-end framework: I produced CMB maps from <em>Planck</em> LFI data, implemented the
+    cosmological likelihood and derived the cosmological parameter constraints. I continued in <em>Cosmoglobe</em>,
+    producing CMB temperature maps, power spectra and cosmological parameters for its first data release, and I now
+    contribute to extending the methodology to the full <em>Planck</em> LFI+HFI dataset. In parallel I developed
+    map-making, component separation and parameter estimation pipelines for <em>QUBIC</em> and <em>LSPE-STRIP</em>.
+    I am currently a member of <em>LiteBIRD</em>, working on the analysis pipeline, cosmic birefringence forecasts
+    and large-scale CMB anomalies.
   entries:
     - title: LiteBIRD
       org: CMB polarization from space
@@ -83,6 +97,13 @@
 
 - title: Teaching & supervision
   icon: co_present
+  intro: >-
+    During my Ph.D. at the University of Milan I was a teaching assistant in scientific computing, astronomy and
+    statistics. At the University of Waterloo I organised and taught a graduate course on statistics for cosmology
+    and astrophysics, and co-supervised students on novel statistical methods in cosmology. I have co-supervised
+    graduate and undergraduate theses at the University of Milan (including an M.Sc. thesis on QUBIC data analysis),
+    and I currently support a Ph.D. student at INAF-OAS and the University of Ferrara with the CMB analysis and
+    simulations for their thesis.
   entries:
     - title: Statistical Tools for Astronomers (PHYS 788)
       org: University of Waterloo
@@ -144,10 +165,34 @@
       org: 17th Marcel Grossmann Meeting
       where: Pescara, Italy
       when: Jul 2024
+    - title: CMB likelihood implementation for BeyondPlanck
+      org: Ph.D. seminar, Dept. of Physics, University of Milan
+      where: Milan, Italy
+      when: Sep 2020
+    - title: Probing the reionisation history of the Universe with CMB polarisation data
+      org: Ph.D. seminar, Dept. of Physics, University of Milan
+      where: Milan, Italy
+      when: Sep 2019
     - title: "Poster: Models for studying the reionisation history of the Universe with CMB polarisation data"
       org: 10th Young Researcher Meeting
       where: Rome, Italy
       when: Jun 2019
+
+- title: Schools & workshops
+  icon: groups
+  entries:
+    - title: ISAPP 2023 — Neutrino physics, astrophysics and cosmology
+      org: School
+      where: Varenna, Italy
+      when: Jun – Jul 2023
+    - title: Surveys 2 Discoveries Conference
+      org: Workshop
+      where: Montréal, Canada
+      when: May 2023
+    - title: Cosmological component separation course
+      org: School
+      where: Oslo, Norway
+      when: Aug 2019
 
 - title: Outreach & community
   icon: diversity_3
@@ -156,6 +201,10 @@
       org: Planetario di Milano “Ulrico Hoepli”
       when: 2019 – 2023
       text: Public lectures and podcasts on cosmology and astrophysics.
+      bullets:
+        - "<em>La (molto) lunga evoluzione dell’Universo in una sera</em>"
+        - "<em>I primi tre minuti dell’Universo</em>"
+        - "<em>Dove e quando? Evoluzione della Fisica dal determinismo all’indeterminazione</em>"
     - title: EDI Journal Club & grad/undergrad mentoring program
       org: University of Waterloo
       when: 2023 – 2024
@@ -183,3 +232,33 @@
       value: CAMB, CosmoMC, Cobaya, Commander1/3, HEALPix, PySM
     - name: Python
       value: numpy, scipy, pandas, matplotlib, MCMC and ML tools
+
+- title: Contributions to collaboration papers
+  icon: edit_note
+  intro: >-
+    Recently my first-author work has focused on statistical cosmology — marginalising over model uncertainty
+    within a Bayesian framework — and on novel statistical techniques for the analysis of large-scale structure data.
+  bullets:
+    - "<strong>CORE</strong> (2018): Fisher forecasts on cosmological parameters and ΛCDM extensions."
+    - "<strong>LSPE</strong>: Fisher forecasts for primordial B-mode detection; component separation and CMB reconstruction analyses for LSPE-STRIP."
+    - "<strong>BeyondPlanck</strong>: led the cosmological analysis (paper XII); major contributions to CMB map estimation and quality assessment and to Commander3 component separation (papers I, X, XI)."
+    - "<strong>Cosmoglobe DR1</strong>: CMB maps, power spectra and cosmological parameter constraints."
+    - "<strong>Regnier et al. (2023)</strong>: co-supervised the two lead students (E. Manzan, Ph.D.; L. Zapelli, M.Sc.)."
+    - "<strong>CosmoVerse White Paper</strong>: contributed to the CMB sections."
+
+- title: References
+  icon: contact_page
+  pdf_only: true
+  entries:
+    - title: Prof. Hans Kristian Kamfjord Eriksen
+      org: University of Oslo
+      text: h.k.k.eriksen@astro.uio.no
+    - title: Dr. Loris Colombo
+      org: University of Milan
+      text: loris.colombo@unimi.it
+    - title: Prof. Will Percival
+      org: Director, Waterloo Centre for Astrophysics, University of Waterloo
+      text: will.percival@uwaterloo.ca
+    - title: Prof. Glen McGee
+      org: Dept. of Statistics and Actuarial Science, University of Waterloo
+      text: glen.mcgee@uwaterloo.ca

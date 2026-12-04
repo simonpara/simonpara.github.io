@@ -14,13 +14,15 @@
 </header>
 
 <nav class="toc no-print" aria-label="CV sections">
-  {% for s in cv %}<a class="chip" href="#{{ s.title|slugify }}">{{ s.title }}</a>{% endfor %}
+  {% for s in cv if not s.pdf_only %}<a class="chip" href="#{{ s.title|slugify }}">{{ s.title }}</a>{% endfor %}
   <a class="chip" href="#publications">Publications</a>
 </nav>
 
-{% for s in cv %}
+{% for s in cv if not s.pdf_only %}
 <section class="cv-section card card--outlined" id="{{ s.title|slugify }}">
   <h2 class="cv-section__title"><span class="material-symbols-outlined" aria-hidden="true">{{ s.icon }}</span>{{ s.title }}</h2>
+  {% if s.intro %}<p class="cv-section__intro">{{ s.intro|safe }}</p>{% endif %}
+  {% if s.bullets %}<ul class="cv-section__bullets">{% for b in s.bullets %}<li>{{ b|safe }}</li>{% endfor %}</ul>{% endif %}
   {% if s.skills %}
   <dl class="skills">
     {% for k in s.skills %}<dt>{{ k.name }}</dt><dd>{{ k.value }}</dd>{% endfor %}

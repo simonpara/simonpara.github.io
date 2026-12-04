@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ site.author.name }} — Curriculum Vitae</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,300..700&display=block">
+<style>
+  @page {
+    size: A4;
+    margin: 16mm 17mm 18mm;
+    @bottom-center { content: counter(page) " / " counter(pages); font: 8pt "Roboto Flex", sans-serif; color: #74777f; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font: 9.6pt/1.45 "Roboto Flex", Roboto, Helvetica, Arial, sans-serif; color: #1a1b20; }
+  a { color: inherit; text-decoration: none; }
+  em { font-style: italic; }
+  strong { font-weight: 600; }
+  p { margin: 0 0 4pt; }
+
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 12pt;
+           padding-bottom: 8pt; border-bottom: 2pt solid #2f5ca8; margin-bottom: 4pt; }
+  h1 { font-size: 24pt; font-weight: 400; letter-spacing: -.01em; margin: 0; line-height: 1.1; }
+  .role { color: #44474f; font-size: 10.5pt; margin-top: 3pt; }
+  .contacts { text-align: right; font-size: 8.6pt; color: #44474f; line-height: 1.55; }
+  .contacts a { color: #2f5ca8; }
+  .updated { font-size: 7.8pt; color: #74777f; text-align: right; margin-bottom: 6pt; }
+
+  section { margin-top: 12pt; }
+  h2 { font-size: 9.2pt; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: #2f5ca8;
+       border-bottom: .6pt solid #c4c6d0; padding-bottom: 2.5pt; margin: 0 0 5pt; break-after: avoid; }
+  .intro { color: #2c2e35; margin-bottom: 5pt; text-align: justify; }
+
+  .entry { display: grid; grid-template-columns: 31mm 1fr; column-gap: 4mm; padding: 3pt 0; break-inside: avoid; }
+  .when { color: #2f5ca8; font-weight: 500; font-size: 8.6pt; padding-top: 1pt; font-variant-numeric: tabular-nums; }
+  .title { font-weight: 600; }
+  .org { color: #44474f; }
+  .entry p { margin: 1pt 0 0; }
+  ul { margin: 2pt 0 0; padding-left: 11pt; }
+  li { margin: .5pt 0; }
+  li::marker { color: #74777f; }
+
+  dl { display: grid; grid-template-columns: 31mm 1fr; column-gap: 4mm; row-gap: 2pt; margin: 0; }
+  dt { color: #2f5ca8; font-weight: 500; font-size: 8.6pt; }
+  dd { margin: 0; }
+
+  ol.pubs { margin: 4pt 0 0; padding-left: 0; list-style: none; }
+  ol.pubs li { display: grid; grid-template-columns: 7mm 1fr; padding: 2.5pt 0; break-inside: avoid; }
+  .num { color: #74777f; font-size: 8.4pt; font-variant-numeric: tabular-nums; }
+  .ptitle { font-style: italic; }
+  .pmeta { color: #44474f; font-size: 8.8pt; }
+  .cites { color: #2f5ca8; font-weight: 500; white-space: nowrap; }
+</style>
+</head>
+<body>
+{% macro render_section(s) %}
+<section>
+  <h2>{{ s.title }}</h2>
+  {% if s.intro %}<p class="intro">{{ s.intro|safe }}</p>{% endif %}
+  {% if s.bullets %}<ul>{% for b in s.bullets %}<li>{{ b|safe }}</li>{% endfor %}</ul>{% endif %}
+  {% if s.skills %}
+  <dl>{% for k in s.skills %}<dt>{{ k.name }}</dt><dd>{{ k.value }}</dd>{% endfor %}</dl>
+  {% endif %}
+  {% for e in s.entries or [] %}
+  <div class="entry">
+    <div class="when">{{ e.when or "" }}</div>
+    <div>
+      <div><span class="title">{% if e.link %}<a href="{{ e.link }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</span>{% if e.org or e.where %} — <span class="org">{{ [e.org, e.where]|select|join(", ") }}</span>{% endif %}</div>
+      {% if e.text %}<p>{{ e.text|safe }}</p>{% endif %}
+      {% if e.bullets %}<ul>{% for b in e.bullets %}<li>{{ b|safe }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+{% endmacro %}
+
+<header>
+  <div>
+    <h1>{{ site.author.name }}</h1>
+    <div class="role">{{ site.author.role }} · {{ site.author.affiliation }}</div>
+  </div>
+  <div class="contacts">
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><br>
+    <a href="{{ site.url }}">{{ site.url|replace("https://", "") }}</a><br>
+    ORCID <a href="https://orcid.org/{{ site.author.orcid }}">{{ site.author.orcid }}</a>
+  </div>
+</header>
+<div class="updated">Updated {{ today|date("%B %Y") }}</div>
+
+{% for s in cv if not s.pdf_only %}{{ render_section(s) }}{% endfor %}
+
+{% set m = pubs.metrics %}
+<section>
+  <h2>Publications</h2>
+  <p class="intro">
+    {{ m.papers }} publications ({{ m.refereed }} refereed, {{ m.first_author }} as first author){% if m.citations %},
+    {{ m.citations }} citations, h-index {{ m.h_index }}{% endif %} — source: NASA ADS, {{ pubs.updated|date("%B %Y") }}.
+    Full, always up-to-date list at <a href="{{ site.url }}/publications/" style="color:#2f5ca8">{{ site.url|replace("https://", "") }}/publications</a>.
+  </p>
+  <ol class="pubs">
+    {% for p in papers %}
+    <li>
+      <span class="num">{{ loop.revindex }}.</span>
+      <div>
+        <span class="ptitle">{% if p.bibcode %}<a href="https://ui.adsabs.harvard.edu/abs/{{ p.bibcode }}/abstract">{{ p.title|safe }}</a>{% else %}{{ p.title|safe }}{% endif %}</span><br>
+        <span class="pmeta">
+          {%- for a in p.authors -%}
+          {%- if a.gap %}… {% endif -%}
+          {%- if a.me %}<strong>{{ a.name }}</strong>{% else %}{{ a.name }}{% endif -%}
+          {%- if not loop.last %}, {% endif -%}
+          {%- endfor -%}
+          {%- if p.others > 0 %} +{{ p.others }} co-author{{ "s" if p.others != 1 }}{% endif %}<br>
+          {{ p.pub }}{% if not p.preprint %}{% if p.volume %}, {{ p.volume }}{% endif %}{% if p.page %}, {{ p.page }}{% endif %}{% endif %} ({{ p.year }}){% if p.arxiv and p.preprint %}, arXiv:{{ p.arxiv }}{% endif %}
+          {%- if p.citations %} · <span class="cites">{{ p.citations }} citation{{ 's' if p.citations != 1 }}</span>{% endif %}
+        </span>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+{% for s in cv if s.pdf_only %}{{ render_section(s) }}{% endfor %}
+</body>
+</html>

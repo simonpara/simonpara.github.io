@@ -133,6 +133,11 @@
 - title: Invited talks
   icon: campaign
   entries:
+    - title: Birefringence
+      org: CMB DAY 3 — Italian Space Agency & Italian LiteBIRD community, “The Science Case” session
+      where: ASI, Rome, Italy
+      when: Dec 2026
+      link: https://www.asi.it/event/cmb-day-3/
     - title: Hints of new physics from CMB polarization measurements
       org: Hot topics in Modern Cosmology – Spontaneous Workshop XVII, IESC
       where: Cargèse, France
@@ -157,6 +162,11 @@
 - title: Conference talks
   icon: record_voice_over
   entries:
+    - title: How to use Cosmoglobe OpenHFI to constrain cosmic birefringence
+      org: "Nordita program “Global End-to-End Analysis at All Frequencies”"
+      where: Stockholm, Sweden
+      when: Sep 2026
+      link: https://indico.fysik.su.se/event/9149/contributions/15416/
     - title: The cosmological analysis of Planck LFI raw data from BeyondPlanck and beyond
       org: 17th Marcel Grossmann Meeting
       where: Pescara, Italy

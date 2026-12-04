@@ -2,11 +2,11 @@
  "source": "NASA ADS",
  "updated": "2026-12-04",
  "metrics": {
-  "papers": 54,
-  "refereed": 38,
-  "first_author": 7,
-  "citations": 1727,
-  "h_index": 19
+  "papers": 39,
+  "refereed": 32,
+  "first_author": 4,
+  "citations": 1583,
+  "h_index": 18
  },
  "papers": [
   {
@@ -131,93 +131,12 @@
    "volume": "14145",
    "page": "141452E",
    "doi": "10.1117/12.3104718",
-   "arxiv": null,
+   "arxiv": "2607.25285",
    "bibcode": "2026SPIE14145E..2EA",
-   "citations": 1,
+   "citations": 8,
    "refereed": false,
    "preprint": false,
    "doctype": "inproceedings"
-  },
-  {
-   "title": "Enhanced Energy Density in AC || LTO Hybrid Li-Ion Supercapacitors via Anode Pre-Lithiation",
-   "authors": [
-    {
-     "name": "M. Colalongo",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    },
-    {
-     "name": "P. Agola",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "M. Bazzani",
-     "me": false,
-     "gap": false
-    }
-   ],
-   "others": 1,
-   "first_author": false,
-   "year": 2026,
-   "pub": "ECS Meeting Abstracts",
-   "volume": "01",
-   "page": "596",
-   "doi": "10.1149/MA2026-014596mtgabs",
-   "arxiv": null,
-   "bibcode": "2026ECSMA..01..596C",
-   "citations": 0,
-   "refereed": false,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "LiteBIRD Mission Overview after Mission Reformation",
-   "authors": [
-    {
-     "name": "LiteBIRD Collaboration",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "K. Aizawa",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "H. Akamatsu",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Akizawa",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 170,
-   "first_author": false,
-   "year": 2026,
-   "pub": "arXiv e-prints",
-   "volume": null,
-   "page": "arXiv:2607.25285",
-   "doi": "10.48550/arXiv.2607.25285",
-   "arxiv": "2607.25285",
-   "bibcode": "2026arXiv260725285L",
-   "citations": 8,
-   "refereed": false,
-   "preprint": true,
-   "doctype": "eprint"
   },
   {
    "title": "Alleviating prior dependencies for DESI DR1 clustering fits through reparameterization",
@@ -256,39 +175,6 @@
    "refereed": false,
    "preprint": true,
    "doctype": "eprint"
-  },
-  {
-   "title": "Failure mechanisms and risk assessment methodologies for lithium-ion batteries: A comprehensive review",
-   "authors": [
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    },
-    {
-     "name": "M. Tulabi",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Bubbico",
-     "me": false,
-     "gap": false
-    }
-   ],
-   "others": 0,
-   "first_author": true,
-   "year": 2026,
-   "pub": "Journal of Energy Storage",
-   "volume": "162",
-   "page": "122130",
-   "doi": "10.1016/j.est.2026.122130",
-   "arxiv": null,
-   "bibcode": "2026JEnSt.16222130P",
-   "citations": 1,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
   },
   {
    "title": "Planck constraints on the scale dependence of isotropic cosmic birefringence",
@@ -370,44 +256,6 @@
    "refereed": true,
    "preprint": false,
    "doctype": "article"
-  },
-  {
-   "title": "Optimization of a Battery Energy Storage System in a Sicilian Renewable Energy Zone",
-   "authors": [
-    {
-     "name": "N. Collura",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "F. Massaro",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "E. Di Mambro",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    }
-   ],
-   "others": 2,
-   "first_author": false,
-   "year": 2025,
-   "pub": "2025 IEEE International Conference on Environment and Electrical Engineering and 2025 IEEE Industrial and Commercial Power Systems Europe (EEEIC / I&CPS Europe)",
-   "volume": null,
-   "page": "9168",
-   "doi": "10.1109/EEEIC/ICPSEurope64998.2025.11169168",
-   "arxiv": null,
-   "bibcode": "2025eeei.conf.9168C",
-   "citations": 0,
-   "refereed": false,
-   "preprint": false,
-   "doctype": "inproceedings"
   },
   {
    "title": "Reducing nuisance prior sensitivity via non-linear reparameterization, with application to EFT analyses of large-scale structure",
@@ -597,7 +445,7 @@
    "volume": "293",
    "page": "00030",
    "doi": "10.1051/epjconf/202429300030",
-   "arxiv": null,
+   "arxiv": "2311.02779",
    "bibcode": "2024EPJWC.29300030M",
    "citations": 3,
    "refereed": false,
@@ -765,49 +613,6 @@
    "refereed": true,
    "preprint": false,
    "doctype": "article"
-  },
-  {
-   "title": "Measuring the CMB primordial B-modes with Bolometric Interferometry",
-   "authors": [
-    {
-     "name": "A. Mennella",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "P. Ade",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "A. Almela",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "G. Amico",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 109,
-   "first_author": false,
-   "year": 2023,
-   "pub": "arXiv e-prints",
-   "volume": null,
-   "page": "arXiv:2311.02779",
-   "doi": "10.48550/arXiv.2311.02779",
-   "arxiv": "2311.02779",
-   "bibcode": "2023arXiv231102779M",
-   "citations": 0,
-   "refereed": false,
-   "preprint": true,
-   "doctype": "eprint"
   },
   {
    "title": "COSMOGLOBE DR1 results. I. Improved Wilkinson Microwave Anisotropy Probe maps through Bayesian end-to-end analysis",
@@ -1660,49 +1465,6 @@
    "doctype": "article"
   },
   {
-   "title": "QUBIC ─ The Q & U Bolometric Interferometer for Cosmology",
-   "authors": [
-    {
-     "name": "C. O'Sullivan",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "D. Burke",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "M. De Petris",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "M. Gradziel",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 110,
-   "first_author": false,
-   "year": 2023,
-   "pub": "2023 17th European Conference on Antennas and Propagation (EuCAP)",
-   "volume": null,
-   "page": "803",
-   "doi": "10.23919/EuCAP57121.2023.10133731",
-   "arxiv": null,
-   "bibcode": "2023euca.conf..803O",
-   "citations": 0,
-   "refereed": false,
-   "preprint": false,
-   "doctype": "inproceedings"
-  },
-  {
    "title": "Status of QUBIC, the Q&amp;U Bolometer for Cosmology",
    "authors": [
     {
@@ -1746,44 +1508,6 @@
    "doctype": "eprint"
   },
   {
-   "title": "In-Situ Defect Detection of Metal Additive Manufacturing: An Integrated Framework",
-   "authors": [
-    {
-     "name": "D. Cannizzaro",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "A. G. Varrella",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    },
-    {
-     "name": "R. Sampieri",
-     "me": false,
-     "gap": false
-    }
-   ],
-   "others": 4,
-   "first_author": false,
-   "year": 2022,
-   "pub": "IEEE Transactions on Emerging Topics in Computing",
-   "volume": "10",
-   "page": "74",
-   "doi": "10.1109/TETC.2021.3108844",
-   "arxiv": null,
-   "bibcode": "2022ITETC..10...74C",
-   "citations": 8,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
    "title": "The large scale polarization explorer (LSPE) for CMB measurements: performance forecast",
    "authors": [
     {
@@ -1825,87 +1549,6 @@
    "refereed": true,
    "preprint": false,
    "doctype": "article"
-  },
-  {
-   "title": "Transportation physical activity earlier in life and areas of the brain related to dementia later in life",
-   "authors": [
-    {
-     "name": "E. R. Torres",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "B. B. Bendlin",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "W. Kassahun-Yimer",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "V. A. Magnotta",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    }
-   ],
-   "others": 0,
-   "first_author": false,
-   "year": 2021,
-   "pub": "Journal of Transport and Health",
-   "volume": "20",
-   "page": "100992",
-   "doi": "10.1016/j.jth.2020.100992",
-   "arxiv": null,
-   "bibcode": "2021JTHea..2000992T",
-   "citations": 1,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "Image analytics and machine learning for in-situ defects detection in Additive Manufacturing",
-   "authors": [
-    {
-     "name": "D. Cannizzaro",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "A. G. Varrella",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    },
-    {
-     "name": "R. Sampieri",
-     "me": false,
-     "gap": false
-    }
-   ],
-   "others": 3,
-   "first_author": false,
-   "year": 2021,
-   "pub": "2021 Design, Automation & Test in Europe Conference & Exhibition (DATE)",
-   "volume": null,
-   "page": "113",
-   "doi": "10.23919/DATE51398.2021.9474175",
-   "arxiv": null,
-   "bibcode": "2021date.conf..113C",
-   "citations": 1,
-   "refereed": false,
-   "preprint": false,
-   "doctype": "inproceedings"
   },
   {
    "title": "Exploring cosmic origins with CORE: Survey requirements and mission design",
@@ -1990,209 +1633,6 @@
    "bibcode": "2018JCAP...04..017D",
    "citations": 166,
    "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "Overcoming data scarcity with transfer learning",
-   "authors": [
-    {
-     "name": "M. L. Hutchinson",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "E. Antono",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "B. M. Gibbons",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    }
-   ],
-   "others": 2,
-   "first_author": false,
-   "year": 2017,
-   "pub": "arXiv e-prints",
-   "volume": null,
-   "page": "arXiv:1711.05099",
-   "doi": "10.48550/arXiv.1711.05099",
-   "arxiv": "1711.05099",
-   "bibcode": "2017arXiv171105099H",
-   "citations": 65,
-   "refereed": false,
-   "preprint": true,
-   "doctype": "eprint"
-  },
-  {
-   "title": "Inverse Design of Bulk Morphologies in Multiblock Polymers Using Particle Swarm Optimization",
-   "authors": [
-    {
-     "name": "M. R. Khadilkar",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    },
-    {
-     "name": "K. T. Delaney",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "G. H. Fredrickson",
-     "me": false,
-     "gap": false
-    }
-   ],
-   "others": 0,
-   "first_author": false,
-   "year": 2017,
-   "pub": "Macromolecules",
-   "volume": "50",
-   "page": "6702",
-   "doi": "10.1021/acs.macromol.7b01204",
-   "arxiv": null,
-   "bibcode": "2017MaMol..50.6702K",
-   "citations": 34,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "High-Dimensional Materials and Process Optimization using Data-driven Experimental Design with Well-Calibrated Uncertainty Estimates",
-   "authors": [
-    {
-     "name": "J. Ling",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "M. Hutchinson",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "E. Antono",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    }
-   ],
-   "others": 1,
-   "first_author": false,
-   "year": 2017,
-   "pub": "arXiv e-prints",
-   "volume": null,
-   "page": "arXiv:1704.07423",
-   "doi": "10.48550/arXiv.1704.07423",
-   "arxiv": "1704.07423",
-   "bibcode": "2017arXiv170407423L",
-   "citations": 4,
-   "refereed": false,
-   "preprint": true,
-   "doctype": "eprint"
-  },
-  {
-   "title": "Perspective: Materials informatics across the product lifecycle: Selection, manufacturing, and certification",
-   "authors": [
-    {
-     "name": "G. J. Mulholland",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. P. Paradiso",
-     "me": true,
-     "gap": false
-    }
-   ],
-   "others": 0,
-   "first_author": false,
-   "year": 2016,
-   "pub": "APL Materials",
-   "volume": "4",
-   "page": "053207",
-   "doi": "10.1063/1.4945422",
-   "arxiv": null,
-   "bibcode": "2016APLM....4e3207M",
-   "citations": 11,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "Cyclic Solvent Annealing Improves Feature Orientation in Block Copolymer Thin Films",
-   "authors": [
-    {
-     "name": "S. P. Paradiso",
-     "me": true,
-     "gap": false
-    },
-    {
-     "name": "K. T. Delaney",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "C. J. García-Cervera",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "H. D. Ceniceros",
-     "me": false,
-     "gap": false
-    }
-   ],
-   "others": 1,
-   "first_author": true,
-   "year": 2016,
-   "pub": "Macromolecules",
-   "volume": "49",
-   "page": "1743",
-   "doi": "10.1021/acs.macromol.5b02107",
-   "arxiv": null,
-   "bibcode": "2016MaMol..49.1743P",
-   "citations": 18,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "Control of Boiler Feedwater and Cooling Water",
-   "authors": [
-    {
-     "name": "S. M. Paradiso",
-     "me": true,
-     "gap": false
-    }
-   ],
-   "others": 0,
-   "first_author": true,
-   "year": 1952,
-   "pub": "Journal of the American Water Works Association",
-   "volume": "44",
-   "page": "484",
-   "doi": "10.1002/j.1551-8833.1952.tb15813.x",
-   "arxiv": null,
-   "bibcode": "1952JAWWA..44f.484P",
-   "citations": 0,
-   "refereed": false,
    "preprint": false,
    "doctype": "article"
   }

@@ -17,11 +17,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -53,5 +50,16 @@ jobs:
         with:
           path: site
 
+  # Deploy runs as its own job, as GitHub's Pages docs recommend: the uploaded
+  # site artifact is registered by the time this job starts, and if a deploy
+  # ever fails transiently, "Re-run failed jobs" retries only this step without
+  # re-fetching ADS or rebuilding.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4

@@ -245,7 +245,6 @@ a.chip--tonal:hover { background: color-mix(in srgb, var(--primary-container) 85
   font-size: 20px; width: 36px; height: 36px; display: grid; place-items: center;
   border-radius: 10px; background: var(--primary-container); color: var(--on-primary-container);
 }
-.cv-section__intro { color: var(--on-surface-variant); margin: 4px 0 8px; }
 .cv-section__bullets { margin: 4px 0 0; padding-left: 18px; }
 .cv-section__bullets li { margin: 4px 0; }
 .cv-section__bullets li::marker { color: var(--outline); }

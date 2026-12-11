@@ -1,7 +1,7 @@
 # Single source of truth for the CV: the web page (/cv/) AND the PDF
 # (assets/pdf/Simone_Paradiso_fullCV.pdf, regenerated on every build).
 #
-# Section keys: title, icon (Material Symbols name), intro (paragraph),
+# Section keys: title, icon (Material Symbols name), intro (paragraph, PDF only),
 #   bullets (list), entries (list), skills (list), pdf_only (true = PDF only).
 # Entry keys (all optional): title, org, where, when, text, bullets (list), link.
 # Text may contain simple HTML such as <em>…</em>.
@@ -63,11 +63,16 @@
     fully Bayesian end-to-end framework: I produced CMB maps from <em>Planck</em> LFI data, implemented the
     cosmological likelihood and derived the cosmological parameter constraints. I continued in <em>Cosmoglobe</em>,
     producing CMB temperature maps, power spectra and cosmological parameters for its first data release, and I now
-    contribute to extending the methodology to the full <em>Planck</em> LFI+HFI dataset. In parallel I developed
-    map-making, component separation and parameter estimation pipelines for <em>QUBIC</em> and <em>LSPE-STRIP</em>.
-    I am currently a member of <em>LiteBIRD</em>, working on the analysis pipeline, cosmic birefringence forecasts
-    and large-scale CMB anomalies.
+    contribute to extending the methodology to the full <em>Planck</em> LFI+HFI dataset within the <em>OpenHFI</em>
+    project. In parallel I developed map-making, component separation and parameter estimation pipelines for
+    <em>QUBIC</em> and <em>LSPE-STRIP</em>. As an external collaborator of <em>DESI</em> I applied Generalized Additive
+    Models to remove projection effects in the DR2 full-shape cosmological analysis. I am currently a member of
+    <em>LiteBIRD</em>, working on the analysis pipeline, cosmic birefringence forecasts and large-scale CMB anomalies,
+    and of the newly created <em>CMB-Teide</em> experiment.
   entries:
+    - title: CMB-Teide
+      org: A new CMB experiment at the Teide Observatory, Tenerife
+      when: 2026 – present
     - title: LiteBIRD
       org: CMB polarization from space
       when: 2025 – present
@@ -80,7 +85,7 @@
       org: End-to-end Bayesian analysis of the microwave sky
       when: 2021 – present
       link: https://cosmoglobe.uio.no
-      text: Likelihood methods, CMB maps, cosmological parameter estimation (DR1).
+      text: Likelihood methods, CMB maps, cosmological parameter estimation (DR1); OpenHFI, the extension to the full Planck LFI+HFI dataset.
     - title: QUBIC
       org: Bolometric interferometry for the CMB
       when: 2020 – present
@@ -102,7 +107,7 @@
     statistics. At the University of Waterloo I organised and taught a graduate course on statistics for cosmology
     and astrophysics, and co-supervised students on novel statistical methods in cosmology. I have co-supervised
     graduate and undergraduate theses at the University of Milan (including an M.Sc. thesis on QUBIC data analysis),
-    and I currently support a Ph.D. student at INAF-OAS and the University of Ferrara with the CMB analysis and
+    and I supported a Ph.D. student at INAF-OAS and the University of Ferrara with the CMB analysis and
     simulations for their thesis.
   entries:
     - title: Statistical Tools for Astronomers (PHYS 788)
@@ -246,8 +251,8 @@
 - title: Contributions to collaboration papers
   icon: edit_note
   intro: >-
-    Recently my first-author work has focused on statistical cosmology — marginalising over model uncertainty
-    within a Bayesian framework — and on novel statistical techniques for the analysis of large-scale structure data.
+    Main contributions to collaboration papers beyond my first-author work. The complete list, updated
+    automatically from NASA ADS, is under Publications.
   bullets:
     - "<strong>CORE</strong> (2018): Fisher forecasts on cosmological parameters and ΛCDM extensions."
     - "<strong>LSPE</strong>: Fisher forecasts for primordial B-mode detection; component separation and CMB reconstruction analyses for LSPE-STRIP."

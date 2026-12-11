@@ -1,6 +1,6 @@
 {
  "source": "NASA ADS",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "metrics": {
   "papers": 39,
   "refereed": 32,
@@ -133,7 +133,7 @@
    "doi": "10.1117/12.3104718",
    "arxiv": "2607.25285",
    "bibcode": "2026SPIE14145E..2EA",
-   "citations": 8,
+   "citations": 7,
    "refereed": false,
    "preprint": false,
    "doctype": "inproceedings"
@@ -177,44 +177,6 @@
    "doctype": "eprint"
   },
   {
-   "title": "Planck constraints on the scale dependence of isotropic cosmic birefringence",
-   "authors": [
-    {
-     "name": "M. Ballardini",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "A. Gruppuso",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    },
-    {
-     "name": "S. S. Sirletti",
-     "me": false,
-     "gap": false
-    }
-   ],
-   "others": 1,
-   "first_author": false,
-   "year": 2025,
-   "pub": "Journal of Cosmology and Astroparticle Physics",
-   "volume": "2025",
-   "page": "075",
-   "doi": "10.1088/1475-7516/2025/09/075",
-   "arxiv": "2507.16714",
-   "bibcode": "2025JCAP...09..075B",
-   "citations": 15,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
    "title": "The CosmoVerse White Paper: Addressing observational tensions in cosmology with systematics and fundamental physics",
    "authors": [
     {
@@ -253,6 +215,44 @@
    "arxiv": "2504.01669",
    "bibcode": "2025PDU....4901965D",
    "citations": 667,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "Planck constraints on the scale dependence of isotropic cosmic birefringence",
+   "authors": [
+    {
+     "name": "M. Ballardini",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "A. Gruppuso",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": false
+    },
+    {
+     "name": "S. S. Sirletti",
+     "me": false,
+     "gap": false
+    }
+   ],
+   "others": 1,
+   "first_author": false,
+   "year": 2025,
+   "pub": "Journal of Cosmology and Astroparticle Physics",
+   "volume": "2025",
+   "page": "075",
+   "doi": "10.1088/1475-7516/2025/09/075",
+   "arxiv": "2507.16714",
+   "bibcode": "2025JCAP...09..075B",
+   "citations": 15,
    "refereed": true,
    "preprint": false,
    "doctype": "article"
@@ -367,49 +367,6 @@
    "doctype": "article"
   },
   {
-   "title": "Identifying frequency de-correlated dust residuals in B-mode maps by exploiting the spectral capability of bolometric interferometry",
-   "authors": [
-    {
-     "name": "M. Regnier",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "E. Manzan",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "J.-Ch. Hamilton",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "A. Mennella",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 19,
-   "first_author": false,
-   "year": 2024,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "686",
-   "page": "A271",
-   "doi": "10.1051/0004-6361/202347890",
-   "arxiv": "2309.02957",
-   "bibcode": "2024A&A...686A.271R",
-   "citations": 9,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
    "title": "Cosmological measurements from the CMB and BAO are insensitive to the tail probability in the assumed likelihood",
    "authors": [
     {
@@ -446,6 +403,49 @@
    "refereed": true,
    "preprint": false,
    "doctype": "article"
+  },
+  {
+   "title": "The advantage of Bolometric Interferometry for controlling Galactic foreground contamination in CMB primordial B-modes measurements",
+   "authors": [
+    {
+     "name": "E. Manzan",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "M. Regnier",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "J.-Ch. Hamilton",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "A. Mennella",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": true
+    }
+   ],
+   "others": 15,
+   "first_author": false,
+   "year": 2024,
+   "pub": "mm Universe 2023 - Observing the Universe at mm Wavelengths",
+   "volume": "293",
+   "page": "00029",
+   "doi": "10.1051/epjconf/202429300029",
+   "arxiv": "2311.01814",
+   "bibcode": "2024EPJWC.29300029M",
+   "citations": 1,
+   "refereed": false,
+   "preprint": false,
+   "doctype": "inproceedings"
   },
   {
    "title": "Measuring the CMB primordial B-modes with Bolometric Interferometry. Status and future prospects of the QUBIC experiment",
@@ -491,15 +491,15 @@
    "doctype": "inproceedings"
   },
   {
-   "title": "The advantage of Bolometric Interferometry for controlling Galactic foreground contamination in CMB primordial B-modes measurements",
+   "title": "Identifying frequency de-correlated dust residuals in B-mode maps by exploiting the spectral capability of bolometric interferometry",
    "authors": [
     {
-     "name": "E. Manzan",
+     "name": "M. Regnier",
      "me": false,
      "gap": false
     },
     {
-     "name": "M. Regnier",
+     "name": "E. Manzan",
      "me": false,
      "gap": false
     },
@@ -519,19 +519,19 @@
      "gap": true
     }
    ],
-   "others": 15,
+   "others": 19,
    "first_author": false,
    "year": 2024,
-   "pub": "mm Universe 2023 - Observing the Universe at mm Wavelengths",
-   "volume": "293",
-   "page": "00029",
-   "doi": "10.1051/epjconf/202429300029",
-   "arxiv": "2311.01814",
-   "bibcode": "2024EPJWC.29300029M",
-   "citations": 1,
-   "refereed": false,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "686",
+   "page": "A271",
+   "doi": "10.1051/0004-6361/202347890",
+   "arxiv": "2309.02957",
+   "bibcode": "2024A&A...686A.271R",
+   "citations": 9,
+   "refereed": true,
    "preprint": false,
-   "doctype": "inproceedings"
+   "doctype": "article"
   },
   {
    "title": "LSPE-Strip on-sky calibration strategy using bright celestial sources",
@@ -615,49 +615,6 @@
    "doctype": "article"
   },
   {
-   "title": "COSMOGLOBE DR1 results. II. Constraints on isotropic cosmic birefringence from reprocessed WMAP and Planck LFI data",
-   "authors": [
-    {
-     "name": "J. R. Eskilt",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "D. J. Watts",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Aurlien",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "A. Basyrov",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 26,
-   "first_author": false,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "679",
-   "page": "A144",
-   "doi": "10.1051/0004-6361/202346829",
-   "arxiv": "2305.02268",
-   "bibcode": "2023A&A...679A.144E",
-   "citations": 47,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
    "title": "COSMOGLOBE DR1 results. I. Improved Wilkinson Microwave Anisotropy Probe maps through Bayesian end-to-end analysis",
    "authors": [
     {
@@ -696,6 +653,49 @@
    "arxiv": "2303.08095",
    "bibcode": "2023A&A...679A.143W",
    "citations": 27,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "COSMOGLOBE DR1 results. II. Constraints on isotropic cosmic birefringence from reprocessed WMAP and Planck LFI data",
+   "authors": [
+    {
+     "name": "J. R. Eskilt",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "D. J. Watts",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Aurlien",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "A. Basyrov",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": true
+    }
+   ],
+   "others": 26,
+   "first_author": false,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "679",
+   "page": "A144",
+   "doi": "10.1051/0004-6361/202346829",
+   "arxiv": "2305.02268",
+   "bibcode": "2023A&A...679A.144E",
+   "citations": 47,
    "refereed": true,
    "preprint": false,
    "doctype": "article"
@@ -744,216 +744,6 @@
    "doctype": "article"
   },
   {
-   "title": "BEYONDPLANCK. III. Commander3",
-   "authors": [
-    {
-     "name": "M. Galloway",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "K. J. Andersen",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Aurlien",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Banerji",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 36,
-   "first_author": false,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "675",
-   "page": "A3",
-   "doi": "10.1051/0004-6361/202243137",
-   "arxiv": "2201.03509",
-   "bibcode": "2023A&A...675A...3G",
-   "citations": 48,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "BEYONDPLANCK. IV. Simulations and validation",
-   "authors": [
-    {
-     "name": "M. Brilenkov",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "K. S. F. Fornazier",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "L. T. Hergt",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "G. A. Hoerning",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 46,
-   "first_author": false,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "675",
-   "page": "A4",
-   "doi": "10.1051/0004-6361/202244958",
-   "arxiv": "2209.04437",
-   "bibcode": "2023A&A...675A...4B",
-   "citations": 10,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "BEYONDPLANCK. VIII. Efficient sidelobe convolution and corrections through spin harmonics",
-   "authors": [
-    {
-     "name": "M. Galloway",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "M. Reinecke",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "K. J. Andersen",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Aurlien",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 36,
-   "first_author": false,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "675",
-   "page": "A8",
-   "doi": "10.1051/0004-6361/202243138",
-   "arxiv": "2201.03478",
-   "bibcode": "2023A&A...675A...8G",
-   "citations": 17,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "BEYONDPLANCK. XII. Cosmological parameter constraints with end-to-end error propagation",
-   "authors": [
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    },
-    {
-     "name": "L. P. L. Colombo",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "K. J. Andersen",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Aurlien",
-     "me": false,
-     "gap": false
-    }
-   ],
-   "others": 37,
-   "first_author": true,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "675",
-   "page": "A12",
-   "doi": "10.1051/0004-6361/202244060",
-   "arxiv": "2205.10104",
-   "bibcode": "2023A&A...675A..12P",
-   "citations": 23,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "BEYONDPLANCK. IX. Bandpass and beam leakage corrections",
-   "authors": [
-    {
-     "name": "T. L. Svalheim",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "A. Zonca",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "K. J. Andersen",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Aurlien",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 34,
-   "first_author": false,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "675",
-   "page": "A9",
-   "doi": "10.1051/0004-6361/202243080",
-   "arxiv": "2201.03417",
-   "bibcode": "2023A&A...675A...9S",
-   "citations": 19,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
    "title": "From BEYONDPLANCK to COSMOGLOBE: Preliminary WMAP Q-band analysis",
    "authors": [
     {
@@ -997,134 +787,10 @@
    "doctype": "article"
   },
   {
-   "title": "BEYONDPLANCK. XIV. Polarized foreground emission between 30 and 70 GHz",
+   "title": "BEYONDPLANCK. II. CMB mapmaking through Gibbs sampling",
    "authors": [
     {
-     "name": "T. L. Svalheim",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "K. J. Andersen",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Aurlien",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Banerji",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 33,
-   "first_author": false,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "675",
-   "page": "A14",
-   "doi": "10.1051/0004-6361/202243160",
-   "arxiv": "2011.08503",
-   "bibcode": "2023A&A...675A..14S",
-   "citations": 23,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "BEYONDPLANCK. XI. Bayesian CMB analysis with sample-based end-to-end error propagation",
-   "authors": [
-    {
-     "name": "L. P. L. Colombo",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "J. R. Eskilt",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": false
-    },
-    {
-     "name": "H. Thommesen",
-     "me": false,
-     "gap": false
-    }
-   ],
-   "others": 36,
-   "first_author": false,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "675",
-   "page": "A11",
-   "doi": "10.1051/0004-6361/202244619",
-   "arxiv": "2208.14276",
-   "bibcode": "2023A&A...675A..11C",
-   "citations": 20,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "BEYONDPLANCK. XV. Limits on large-scale polarized anomalous microwave emission from Planck LFI and WMAP",
-   "authors": [
-    {
-     "name": "D. Herman",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "B. Hensley",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "K. J. Andersen",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Aurlien",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 31,
-   "first_author": false,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "675",
-   "page": "A15",
-   "doi": "10.1051/0004-6361/202243081",
-   "arxiv": "2201.03530",
-   "bibcode": "2023A&A...675A..15H",
-   "citations": 21,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "BEYONDPLANCK. X. Planck Low Frequency Instrument frequency maps with sample-based error propagation",
-   "authors": [
-    {
-     "name": "A. Basyrov",
+     "name": "E. Keihänen",
      "me": false,
      "gap": false
     },
@@ -1134,40 +800,40 @@
      "gap": false
     },
     {
-     "name": "L. P. L. Colombo",
+     "name": "K. J. Andersen",
      "me": false,
      "gap": false
     },
     {
-     "name": "J. R. Eskilt",
+     "name": "R. Aurlien",
      "me": false,
      "gap": false
     },
     {
      "name": "S. Paradiso",
      "me": true,
-     "gap": false
+     "gap": true
     }
    ],
-   "others": 35,
+   "others": 37,
    "first_author": false,
    "year": 2023,
    "pub": "Astronomy and Astrophysics",
    "volume": "675",
-   "page": "A10",
-   "doi": "10.1051/0004-6361/202244819",
-   "arxiv": "2208.14293",
-   "bibcode": "2023A&A...675A..10B",
-   "citations": 12,
+   "page": "A2",
+   "doi": "10.1051/0004-6361/202142799",
+   "arxiv": "2011.06024",
+   "bibcode": "2023A&A...675A...2K",
+   "citations": 8,
    "refereed": true,
    "preprint": false,
    "doctype": "article"
   },
   {
-   "title": "BEYONDPLANCK. I. Global Bayesian analysis of the Planck Low Frequency Instrument data",
+   "title": "BEYONDPLANCK. III. Commander3",
    "authors": [
     {
-     "name": "BeyondPlanck Collaboration",
+     "name": "M. Galloway",
      "me": false,
      "gap": false
     },
@@ -1192,59 +858,16 @@
      "gap": true
     }
    ],
-   "others": 40,
+   "others": 36,
    "first_author": false,
    "year": 2023,
    "pub": "Astronomy and Astrophysics",
    "volume": "675",
-   "page": "A1",
-   "doi": "10.1051/0004-6361/202244953",
-   "arxiv": "2011.05609",
-   "bibcode": "2023A&A...675A...1B",
-   "citations": 58,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
-   "title": "BEYONDPLANCK. XIII. Intensity foreground sampling, degeneracies, and priors",
-   "authors": [
-    {
-     "name": "K. J. Andersen",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "D. Herman",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Aurlien",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Banerji",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 39,
-   "first_author": false,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "675",
-   "page": "A13",
-   "doi": "10.1051/0004-6361/202243186",
-   "arxiv": "2201.08188",
-   "bibcode": "2023A&A...675A..13A",
-   "citations": 22,
+   "page": "A3",
+   "doi": "10.1051/0004-6361/202243137",
+   "arxiv": "2201.03509",
+   "bibcode": "2023A&A...675A...3G",
+   "citations": 49,
    "refereed": true,
    "preprint": false,
    "doctype": "article"
@@ -1336,49 +959,6 @@
    "doctype": "article"
   },
   {
-   "title": "BEYONDPLANCK. II. CMB mapmaking through Gibbs sampling",
-   "authors": [
-    {
-     "name": "E. Keihänen",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "A.-S. Suur-Uski",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "K. J. Andersen",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "R. Aurlien",
-     "me": false,
-     "gap": false
-    },
-    {
-     "name": "S. Paradiso",
-     "me": true,
-     "gap": true
-    }
-   ],
-   "others": 37,
-   "first_author": false,
-   "year": 2023,
-   "pub": "Astronomy and Astrophysics",
-   "volume": "675",
-   "page": "A2",
-   "doi": "10.1051/0004-6361/202142799",
-   "arxiv": "2011.06024",
-   "bibcode": "2023A&A...675A...2K",
-   "citations": 8,
-   "refereed": true,
-   "preprint": false,
-   "doctype": "article"
-  },
-  {
    "title": "BEYONDPLANCK. VII. Bayesian estimation of gain and absolute calibration for cosmic microwave background experiments",
    "authors": [
     {
@@ -1416,6 +996,426 @@
    "doi": "10.1051/0004-6361/202244061",
    "arxiv": "2011.08082",
    "bibcode": "2023A&A...675A...7G",
+   "citations": 21,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "BEYONDPLANCK. VIII. Efficient sidelobe convolution and corrections through spin harmonics",
+   "authors": [
+    {
+     "name": "M. Galloway",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "M. Reinecke",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "K. J. Andersen",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Aurlien",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": true
+    }
+   ],
+   "others": 36,
+   "first_author": false,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "675",
+   "page": "A8",
+   "doi": "10.1051/0004-6361/202243138",
+   "arxiv": "2201.03478",
+   "bibcode": "2023A&A...675A...8G",
+   "citations": 17,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "BEYONDPLANCK. IX. Bandpass and beam leakage corrections",
+   "authors": [
+    {
+     "name": "T. L. Svalheim",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "A. Zonca",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "K. J. Andersen",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Aurlien",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": true
+    }
+   ],
+   "others": 34,
+   "first_author": false,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "675",
+   "page": "A9",
+   "doi": "10.1051/0004-6361/202243080",
+   "arxiv": "2201.03417",
+   "bibcode": "2023A&A...675A...9S",
+   "citations": 19,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "BEYONDPLANCK. XI. Bayesian CMB analysis with sample-based end-to-end error propagation",
+   "authors": [
+    {
+     "name": "L. P. L. Colombo",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "J. R. Eskilt",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": false
+    },
+    {
+     "name": "H. Thommesen",
+     "me": false,
+     "gap": false
+    }
+   ],
+   "others": 36,
+   "first_author": false,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "675",
+   "page": "A11",
+   "doi": "10.1051/0004-6361/202244619",
+   "arxiv": "2208.14276",
+   "bibcode": "2023A&A...675A..11C",
+   "citations": 20,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "BEYONDPLANCK. XII. Cosmological parameter constraints with end-to-end error propagation",
+   "authors": [
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": false
+    },
+    {
+     "name": "L. P. L. Colombo",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "K. J. Andersen",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Aurlien",
+     "me": false,
+     "gap": false
+    }
+   ],
+   "others": 37,
+   "first_author": true,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "675",
+   "page": "A12",
+   "doi": "10.1051/0004-6361/202244060",
+   "arxiv": "2205.10104",
+   "bibcode": "2023A&A...675A..12P",
+   "citations": 23,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "BEYONDPLANCK. XIV. Polarized foreground emission between 30 and 70 GHz",
+   "authors": [
+    {
+     "name": "T. L. Svalheim",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "K. J. Andersen",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Aurlien",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Banerji",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": true
+    }
+   ],
+   "others": 33,
+   "first_author": false,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "675",
+   "page": "A14",
+   "doi": "10.1051/0004-6361/202243160",
+   "arxiv": "2011.08503",
+   "bibcode": "2023A&A...675A..14S",
+   "citations": 23,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "BEYONDPLANCK. I. Global Bayesian analysis of the Planck Low Frequency Instrument data",
+   "authors": [
+    {
+     "name": "BeyondPlanck Collaboration",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "K. J. Andersen",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Aurlien",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Banerji",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": true
+    }
+   ],
+   "others": 40,
+   "first_author": false,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "675",
+   "page": "A1",
+   "doi": "10.1051/0004-6361/202244953",
+   "arxiv": "2011.05609",
+   "bibcode": "2023A&A...675A...1B",
+   "citations": 58,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "BEYONDPLANCK. IV. Simulations and validation",
+   "authors": [
+    {
+     "name": "M. Brilenkov",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "K. S. F. Fornazier",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "L. T. Hergt",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "G. A. Hoerning",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": true
+    }
+   ],
+   "others": 46,
+   "first_author": false,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "675",
+   "page": "A4",
+   "doi": "10.1051/0004-6361/202244958",
+   "arxiv": "2209.04437",
+   "bibcode": "2023A&A...675A...4B",
+   "citations": 10,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "BEYONDPLANCK. X. Planck Low Frequency Instrument frequency maps with sample-based error propagation",
+   "authors": [
+    {
+     "name": "A. Basyrov",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "A.-S. Suur-Uski",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "L. P. L. Colombo",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "J. R. Eskilt",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": false
+    }
+   ],
+   "others": 35,
+   "first_author": false,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "675",
+   "page": "A10",
+   "doi": "10.1051/0004-6361/202244819",
+   "arxiv": "2208.14293",
+   "bibcode": "2023A&A...675A..10B",
+   "citations": 12,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "BEYONDPLANCK. XIII. Intensity foreground sampling, degeneracies, and priors",
+   "authors": [
+    {
+     "name": "K. J. Andersen",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "D. Herman",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Aurlien",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Banerji",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": true
+    }
+   ],
+   "others": 39,
+   "first_author": false,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "675",
+   "page": "A13",
+   "doi": "10.1051/0004-6361/202243186",
+   "arxiv": "2201.08188",
+   "bibcode": "2023A&A...675A..13A",
+   "citations": 22,
+   "refereed": true,
+   "preprint": false,
+   "doctype": "article"
+  },
+  {
+   "title": "BEYONDPLANCK. XV. Limits on large-scale polarized anomalous microwave emission from Planck LFI and WMAP",
+   "authors": [
+    {
+     "name": "D. Herman",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "B. Hensley",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "K. J. Andersen",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "R. Aurlien",
+     "me": false,
+     "gap": false
+    },
+    {
+     "name": "S. Paradiso",
+     "me": true,
+     "gap": true
+    }
+   ],
+   "others": 31,
+   "first_author": false,
+   "year": 2023,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "675",
+   "page": "A15",
+   "doi": "10.1051/0004-6361/202243081",
+   "arxiv": "2201.03530",
+   "bibcode": "2023A&A...675A..15H",
    "citations": 21,
    "refereed": true,
    "preprint": false,
